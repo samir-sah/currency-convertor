@@ -87,7 +87,7 @@ function ConverterUI() {
   );
 }
 
-/* -------------------- MAIN APP -------------------- */
+
 const App = () => {
   return (
     <div className="w-full h-screen relative bg-black overflow-hidden">
@@ -113,7 +113,7 @@ const App = () => {
         />
       </div>
 
-      {/* Converter UI */}
+
       <ConverterUI />
 
     </div>
